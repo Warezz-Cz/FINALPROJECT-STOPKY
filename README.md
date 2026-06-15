@@ -4,36 +4,39 @@ FINAL PROJECT (STOPKY) project
 Účel/Zadání/Funkce
 -----------------------
 
-* parní mlátička s elektronickým vstřikováním
-    * pára
-    * píst
-    * mikroprocesor
-
-
 Schéma zapojení
 -----------------------
 
-![schéma zapojení](./docs/schema.png)
+[schéma](./docs/schéma%20stopky.jpeg)
+
+
+Vývojový diagram
+-----------------------
+
+[vývojový diagram](./docs/vyvojovy_diagram_v3.png)
+
 
 Popis funkce
 -----------------------
 
-1. ono se to
-2. samo se to
+Zařízení funguje jako digitální stopky s měřením mezičasů. Výstup je přenášen přes UART do terminálu PySerial, kde se na jednom řádku průběžně aktualizuje aktuální čas a poslední mezičas.
+Ovládání tlačítky:
 
-ToDo
------------------------
+S1 krátký stisk — Start / Stop / Pokračovat
+S1 dlouhý stisk (>500 ms) — Reset stopek
+S2 — Uložení mezičasu
 
-* ještě chybí tamto
+Signalizace LED:
+
+LED1 — Stopky běží
+LED2 — Stopky zastaveny
+LED3 — Reset / nula
+
+Časování zajišťuje Timer TIM3, který každou milisekundu vyvolá přerušení a inkrementuje čítač ms. Čas se zobrazuje ve formátu MM:SS,mmm.
 
 Zhodnocení
 -----------------------
 
-Na tomto projektu jsem se naučíl jedno a druhé a došlo mi jak funguje třetí.
-Zlepšil jsem se v tamtom.
+Na tomto projektu jsem si procvičil práci s časovačem TIM3 a jeho využití v přerušení pro přesné měření času. Naučil jsem se jak správně nakonfigurovat UART pro výstup dat do terminálu a jak strukturovat stavový automat pro řízení chodu stopek. Propojil jsem více periferií MCU dohromady do funkčního celku.
 
-Svou práci bych ohodnotil chvalitebně, protože jsem nepracoval úplně samostatně,
-ale vše jsem implementoval a prozkoumal.
-
-Svou práci bych ohodnotil výborně. Nepracoval jsem sice samostatně,
-ale nakonec jsem hotový projekt smazal a vytvořil ho celý znovu sám.
+Svoji práci hodnotím velmi dobře vše šlo bez problému až na pár zádrhelů s vypisováním a pár přepisů v kódu. Hodnotím za 1.
