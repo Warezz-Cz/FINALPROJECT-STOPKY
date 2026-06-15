@@ -73,6 +73,24 @@
  },
  {
   "directory": "/home/kvido/STM8ko/FINAL PROJECT (STOPKY)",
+  "file": "src/uart1.c",
+  "arguments": [
+   "sdcc",
+   "-c",
+   "-Iinc",
+   "-I../SPL/inc",
+   "-I/usr/share/sdcc/include",
+   "-DSTM8S208",
+   "-D_SDCC",
+   "-D_SDCC_",
+   "-D__SDCC",
+   "-D__SDCC__",
+   "-DSDCC_VERSION=40000",
+   "src/uart1.c"
+  ]
+ },
+ {
+  "directory": "/home/kvido/STM8ko/FINAL PROJECT (STOPKY)",
   "file": "../SPL/src/stm8s_adc2.c",
   "arguments": [
    "sdcc",
