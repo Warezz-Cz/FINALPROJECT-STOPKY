@@ -9,13 +9,13 @@ Navrhněte a realizujte digitální stopky s měřením mezičasů na mikrokontr
 Schéma zapojení
 -----------------------
 
-[schéma](./docs/schéma%20stopky.jpeg)
+![schéma](./docs/schéma%20stopky.jpeg)
 
 
 Vývojový diagram
 -----------------------
 
-[vývojový diagram](./docs/vyvojovy_diagram_v3.png)
+![vývojový diagram](./docs/vyvojovy_diagram_v3.png)
 
 
 Popis funkce
