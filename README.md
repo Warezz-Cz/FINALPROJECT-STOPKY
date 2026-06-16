@@ -4,6 +4,8 @@ FINAL PROJECT (STOPKY) project
 Účel/Zadání/Funkce
 -----------------------
 
+Navrhněte a realizujte digitální stopky s měřením mezičasů na mikrokontroléru STM8S208RB. Výsledkem práce bude funkční zařízení ovládané třemi tlačítky, jehož veškerý výstup bude přenášen přes sériové rozhraní do terminálu PySerial. Pomocí LED diod na sonboardu signalizujte různé stavy (beží, stop, reset ...)
+
 Schéma zapojení
 -----------------------
 
